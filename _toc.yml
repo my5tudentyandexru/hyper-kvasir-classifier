@@ -1,0 +1,8 @@
+﻿format: jb-book
+root: book/intro
+chapters:
+  - file: book/01_baseline
+  - file: book/02_finetuning
+  - file: book/03_pseudo_labeling
+  - file: book/04_gradio_demo
+  - file: book/references
