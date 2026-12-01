@@ -1,5 +1,6 @@
 ﻿exclude_patterns:
   - "_build"
+  - ".venv"
   - "data"
   - "src"
   - "Thumbs.db"

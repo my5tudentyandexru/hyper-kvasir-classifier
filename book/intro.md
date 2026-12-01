@@ -1,6 +1,7 @@
 ﻿---
 title: Введение
 ---
+
 > ⚠️ **Disclaimer:**  
 > The outputs of this project — including the trained model, source code, and web interface are provided **strictly for educational and research purposes only**. They are not a medical device or any other final product or service, have not undergone any testing like clinical validation, and **must not be used in real Production, for example in medical diagnosis or decision making**.
 
