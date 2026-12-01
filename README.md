@@ -45,4 +45,4 @@
 * [MIT License](LICENSE).  
 * **Данные (Hyper-Kvasir):** [LICENSE.md](https://github.com/simula/hyper-kvasir/blob/master/LICENSE.md)  
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  
-* **Библиография:** Ссылки на оригинальные статьи находятся в `book/references.md`.
+* **Библиография:** Ссылки на оригинальные статьи находятся в [`book/references.md`](/book/references.md).
