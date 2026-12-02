@@ -1,4 +1,3 @@
 ﻿[project]
-name = "hyper-kvasir-classifier"
-version = "0.1.0"
-
+name = "Hyper-Kvasir Classifier"
+version = "1.0"

@@ -45,4 +45,4 @@ If you use this project for your own purposes, please cite the following works:
 ```
 
 ## ⚖️ Лицензия проекта
-[MIT License](../LICENSE.md).
+[MIT License](../LICENSE).
