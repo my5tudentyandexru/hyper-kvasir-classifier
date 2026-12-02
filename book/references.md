@@ -11,6 +11,12 @@ If you use this project for your own purposes, please cite the following works:
 1. **Datasets: SimulaMet-HOST/HyperKvasir (Hugging Face)**  
    🔗 [Изображения для обучения и валидации](https://huggingface.co/datasets/SimulaMet-HOST/HyperKvasir/tree/main)  
    ⚖️ [LICENSE.md](https://huggingface.co/datasets/SimulaMet-HOST/HyperKvasir/blob/main/README.md)  
+
+2. **Hyper-Kvasir GitHub official repo**  
+   🔗 [Содержит скрипты для работы с датасетом и официальные разбиения (5-fold split)](https://github.com/simula/hyper-kvasir)  
+   ⚖️ [LICENSE.md](https://github.com/simula/hyper-kvasir/blob/master/LICENSE.md)  
+   ⚖️ [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  
+      Данные анонимизированы и не содержат персональной информации.
 ```bibtex
 @article{borgli2020hyperkvasir,
   title={HyperKvasir, a comprehensive multi-class image and video dataset for gastrointestinal endoscopy},
@@ -24,11 +30,6 @@ If you use this project for your own purposes, please cite the following works:
   doi={10.1038/s41597-020-00622-y}
 }
 ```
-2. **Hyper-Kvasir GitHub official repo**  
-   🔗 [Содержит скрипты для работы с датасетом и официальные разбиения (5-fold split)](https://github.com/simula/hyper-kvasir)  
-   ⚖️ [LICENSE.md](https://github.com/simula/hyper-kvasir/blob/master/LICENSE.md)  
-   ⚖️ [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  
-      Данные анонимизированы и не содержат персональной информации.
 
 3. **Архитектура ResNet-18 (PyTorch)**  
    Модель была взята из официальной библиотеки `torchvision` (класс `models.resnet18`).  

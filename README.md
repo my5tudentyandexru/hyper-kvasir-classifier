@@ -2,7 +2,7 @@
 > The outputs of this project — including the trained model, source code, and web interface are provided **strictly for educational and research purposes only**. They are not a medical device or any other final product or service, have not undergone any testing like clinical validation, and **must not be used in real Production, for example in medical diagnosis or decision making**.
 
 > ⚠️ **Отказ от ответственности:**  
-> Результаты проекта, включая обученную модель и веб-интерфейс, предназначены **исключительно для образовательных и исследовательских целей**. Они не являются медицинским изделием либо другим конечным продуктом или услугой, не проходили различные испытания, в том числе клинические и **не могут использоваться для решения реальных задач, например, постановки диагноза или принятия врачебных решений**.
+> Результаты проекта, включая обученную модель, программынй код и веб-интерфейс, предназначены **исключительно для образовательных и исследовательских целей**. Они не являются медицинским изделием либо другим конечным продуктом или услугой, не проходили различные испытания, в том числе клинические и **не могут использоваться для решения реальных задач, например, постановки диагноза или принятия врачебных решений**.
 
 ## 🚀 Обзор проекта Hyper-Kvasir Classifier (ResNet-18)
 Учебно-исследовательский проект по классификации эндоскопических изображений желудочно-кишечного тракта (ЖКТ) с использованием глубокого обучения на основе модели ResNet-18. В работе исследуется применение методов Transfer Learning и полу-супервизорного обучения (Pseudo-labeling) для задачи мультиклассовой классификации (23 класса). 
@@ -33,7 +33,7 @@
 2. Установите зависимости: `pip install -r requirements.txt`
 3. Разместите данные в папке `data/` .
 
-Для локального запуска скачайте данные
+Для локального запуска скачайте данные  
 🔗 [Изображения для обучения и валидации](https://huggingface.co/datasets/SimulaMet-HOST/HyperKvasir/tree/main)  
 🔗 [Cкрипты для работы с датасетом и официальные разбиения (5-fold split)](https://github.com/simula/hyper-kvasir) 
  и разместите их в папке `data/` (которая исключена из Git через `.gitignore`). Ожидаемая структура папки данных:
@@ -42,7 +42,7 @@
 * `data/hyper-kvasir-master/official_splits/5_fold_split.csv` — официальное разбиение.
 
 ## ⚖️ Лицензии
-* [MIT License](LICENSE).  
+* **Проекта:** [MIT License](LICENSE).  
 * **Данные (Hyper-Kvasir):** [LICENSE.md](https://github.com/simula/hyper-kvasir/blob/master/LICENSE.md)  
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)  
 * **Библиография:** Ссылки на оригинальные статьи находятся в [`book/references.md`](/book/references.md).
